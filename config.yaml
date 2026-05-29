@@ -1,0 +1,15 @@
+nerdfont: true
+
+# Directory where worktrees are created.
+# Can be relative to repo root or absolute. Supports `~` for home directory
+# and `{project}` for the main worktree's directory name, so a global config
+# can namespace each repo, e.g. `~/.workmux/{project}`.
+# Default: Sibling directory '<project>__worktrees'.
+worktree_dir: ".worktrees"
+
+# Mode for tmux operations: window (default) or session.
+# - window: Create windows within the current tmux session
+# - session: Create new tmux sessions for each worktree (useful for session-per-project workflows)
+mode: session
+
+
